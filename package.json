@@ -1,0 +1,16 @@
+{
+  "name": "llm-structured-repair",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node 24 deterministic malformed-LLM-JSON recovery engine (prose/fences, single quotes, unquoted keys, trailing commas, Python literals, NaN/Infinity, and truncated delimiters).",
+  "type": "module",
+  "main": "src/index.mjs",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": ["llm", "json-repair", "structured-output", "parser", "ai-agents", "nodejs"],
+  "author": "Kishore K <kishorek1127@gmail.com>",
+  "license": "MIT"
+}
